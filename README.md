@@ -1,2 +1,2 @@
-# ccnr.github.io
+# ccnr
 Front End for CCNR
